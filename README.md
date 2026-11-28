@@ -10,7 +10,7 @@ For over 25 years, I've been turning ideas into code. Sometimes that means helpi
 
 I enjoy experimenting, solving difficult problems, and making complex technology feel simple.
 
-Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandvizion.com/)** and co-founder of **Noema Games**.
+Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandvizion.com/)** and co-founder of **[Noema Games](https://noemagames.com/)**.
 
 ---
 
@@ -37,14 +37,16 @@ The interesting part isn't just what the agent can do. It's how it handles thing
 
 A remote developer operations platform for processes, logs, ports, tunnels, Git workflows, terminal commands, and AI-assisted operations.
 
-Currently in **beta**. I'm also building a **native Android app** to make remote development easier on the go.
+Currently in **beta**, with a working **native Android app** under active development. The mobile app already includes project controls, an integrated Studio (files, editor, and AI chat), and Docker container management.
 
 [Explore DevServerDeck](https://devserverdeck.com/)
 
 ### [Cloakspire](https://cloakspire.co/)
 **Some secrets should stay yours.**
 
-An offline-first vault for developer credentials and secrets, designed around local control instead of cloud dependence.
+An offline-first desktop vault for developer credentials and secrets, designed around local control instead of cloud dependence.
+
+I'm also developing a **companion Android app**. The mobile prototype includes a vault dashboard, projects, credentials, SSH server entries, favorites, and quick links.
 
 [Explore Cloakspire](https://cloakspire.co/)
 
