@@ -2,7 +2,7 @@
 
 ### I build the tools I wish already existed.
 
-**AI Systems Architect · Agentic AI & LLM Reliability · 25+ years in software engineering**
+**AI Systems Architect · Agentic AI Engineer · Game Developer · 25+ years in software engineering**
 
 I build software that thinks, tools that help, and worlds worth exploring.
 
