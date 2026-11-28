@@ -28,6 +28,8 @@ I work across the full product lifecycle, from architecture and engineering to U
 
 An open-source, self-hosted AI agent harness and browser-based development environment. A code editor, terminals, Git, local models, MCP tools, and agent workflows work together in one place.
 
+**My role:** Solo developer and system architect. Designed and implemented the agent harness, tool orchestration, reliability safeguards, and development environment.
+
 The interesting part isn't just what the agent can do. It's how it handles things going wrong:
 
 - Detects repeated tool calls and unproductive loops.
@@ -48,6 +50,8 @@ A remote developer operations platform for processes, logs, ports, tunnels, Git 
 
 The platform is currently in **beta**. Its **native Android app is nearly finished**, with project controls, an integrated Studio (files, editor, and AI chat), and Docker container management.
 
+**My role:** Founder and product architect. Building the SaaS platform, remote agent infrastructure, and native Android application.
+
 [Explore DevServerDeck](https://devserverdeck.com/)
 
 ### [Cloakspire](https://cloakspire.co/)
@@ -58,6 +62,8 @@ The platform is currently in **beta**. Its **native Android app is nearly finish
 An offline-first desktop vault for developer credentials and secrets, designed around local control instead of cloud dependence.
 
 A **nearly finished companion Android app** brings the vault to mobile, including a dashboard, projects, credentials, SSH server entries, favorites, and quick links.
+
+**My role:** Product architect and developer. Building the desktop vault and companion Android application.
 
 [Explore Cloakspire](https://cloakspire.co/)
 
