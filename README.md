@@ -100,6 +100,10 @@ The game development side has shaped the way I think about UI, storytelling, sys
 
 ---
 
-### Curious by nature. Builder by choice.
+## Let's build something meaningful.
 
-[Portfolio](https://logicandvizion.com/) · [LinkedIn](https://www.linkedin.com/in/giannishatzopoulos/) · [X](https://x.com/tzivaeris)
+I'm interested in opportunities where AI engineering, software architecture, and product development come together. I enjoy working with people who care about building useful, thoughtful technology.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/giannishatzopoulos/) · [Explore my work](https://logicandvizion.com/) · [X](https://x.com/tzivaeris)
+
+*Curious by nature. Builder by choice.*
