@@ -71,22 +71,25 @@ A **nearly finished companion Android app** brings the vault to mobile, includin
 
 ## Sometimes I build worlds, too
 
-Game development has been a big part of my journey. I work on interactive products and experiences, including:
+Games and interactive experiences have shaped the way I think about UI, storytelling, and systems.
 
-- **Unannounced mobile game** - an arcade narrative game currently in development. More details to come.
+**In development:** An unannounced arcade narrative game for mobile. More details to come.
 
-- **Travel Agency Simulator** - a travel-business simulation project.
+### Travel Agency Simulator
 
-  [![Watch the Travel Agency Simulator video on YouTube](https://img.youtube.com/vi/ANhWwkx9q9A/hqdefault.jpg)](https://youtu.be/ANhWwkx9q9A)
+A travel-business simulation project.
 
-  [Watch the Travel Agency Simulator video](https://youtu.be/ANhWwkx9q9A)
-- **[Aurora: The Lost Medallion](https://store.steampowered.com/app/1088610/)** - a narrative adventure game developed with Noema Games.
+<a href="https://youtu.be/ANhWwkx9q9A"><img src="https://img.youtube.com/vi/ANhWwkx9q9A/hqdefault.jpg" alt="Watch Travel Agency Simulator gameplay on YouTube" width="320"></a>
 
-  [![Watch the Aurora: The Lost Medallion video on YouTube](https://img.youtube.com/vi/kkdlThnOzhI/hqdefault.jpg)](https://youtu.be/kkdlThnOzhI)
+[Watch gameplay](https://youtu.be/ANhWwkx9q9A)
 
-  [Watch the Aurora: The Lost Medallion video](https://youtu.be/kkdlThnOzhI)
+### [Aurora: The Lost Medallion](https://store.steampowered.com/app/1088610/)
 
-The game development side has shaped the way I think about UI, storytelling, systems, and the people using what I build.
+A narrative adventure game developed with Noema Games.
+
+<a href="https://youtu.be/kkdlThnOzhI"><img src="https://img.youtube.com/vi/kkdlThnOzhI/hqdefault.jpg" alt="Watch the Aurora: The Lost Medallion video on YouTube" width="320"></a>
+
+[Watch the video](https://youtu.be/kkdlThnOzhI) · [Steam](https://store.steampowered.com/app/1088610/)
 
 ---
 
