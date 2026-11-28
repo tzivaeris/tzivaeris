@@ -39,7 +39,7 @@ The interesting part isn't just what the agent can do. It's how it handles thing
 
 **Does it help?** In a published **internal** 40-task benchmark (three runs per condition), **114/120 runs passed with guards enabled**, compared with **104/120 without**. Some results were judged by a separate AI reviewer; five judgments received a human spot-check. This is an early, limited comparison, not independent validation.
 
-[Explore the code](https://github.com/tzivaeris/eidoloom-studio) · [See the benchmark](https://github.com/tzivaeris/eidoloom-studio/blob/main/docs/BENCHMARK.md)
+[Source code](https://github.com/tzivaeris/eidoloom-studio) · [Watch the agent demo](https://github.com/tzivaeris/eidoloom-studio#watch-a-run) · [CI tests](https://github.com/tzivaeris/eidoloom-studio/actions/workflows/tests.yml) · [Benchmark and methodology](https://github.com/tzivaeris/eidoloom-studio/blob/main/docs/BENCHMARK.md)
 
 ### [DevServerDeck](https://devserverdeck.com/)
 **Your development machines, wherever you are.**
