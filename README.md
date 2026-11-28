@@ -30,12 +30,14 @@ An open-source, self-hosted AI agent harness and browser-based development envir
 
 **My role:** Solo developer and system architect. Designed and implemented the agent harness, tool orchestration, reliability safeguards, and development environment.
 
-The interesting part isn't just what the agent can do. It's how it handles things going wrong:
+#### Engineering decisions
 
-- Detects repeated tool calls and unproductive loops.
-- Recovers from malformed outputs and stalled tasks.
-- Uses planning, tests, checkpoints, and approvals to keep work on track.
-- Can create and reuse its own skills when needed.
+**Designed for control, not just autonomy.**
+
+- Agent execution with tool-call safeguards, retries, and loop detection.
+- Human approvals, checkpoints, and controlled recovery.
+- Support for local and remote model backends.
+- Integrated tests and validation during agent workflows.
 
 **Does it help?** In a published **internal** 40-task benchmark (three runs per condition), **114/120 runs passed with guards enabled**, compared with **104/120 without**. Some results were judged by a separate AI reviewer; five judgments received a human spot-check. This is an early, limited comparison, not independent validation.
 
