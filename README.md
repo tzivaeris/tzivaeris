@@ -8,6 +8,17 @@ Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandviz
 
 ---
 
+## What I bring to the table
+
+I work across the full product lifecycle, from architecture and engineering to UX, testing, and delivery.
+
+- Hands-on architecture and engineering, from early concepts to working products.
+- Experience leading multidisciplinary game development teams.
+- Building AI agent systems, developer platforms, and cross-platform applications.
+- Combining technical architecture with product ownership and creative thinking.
+
+---
+
 ## What I'm creating
 
 ### [Eidoloom Studio](https://github.com/tzivaeris/eidoloom-studio)
