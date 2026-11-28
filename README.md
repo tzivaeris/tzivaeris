@@ -2,13 +2,7 @@
 
 ### I build the tools I wish already existed.
 
-**25+ years of turning ideas into software, AI systems, and interactive worlds.**
-
-I build software that thinks, tools that help, and worlds worth exploring.
-
-For over 25 years, I've been turning ideas into code. Sometimes that means helping an AI agent recognize when to stop. Sometimes it's making a developer's day a little easier. And sometimes it's creating an entire game world.
-
-I enjoy experimenting, solving difficult problems, and making complex technology feel simple.
+With over 25 years in software engineering, I turn ideas into AI systems, developer tools, and interactive worlds.
 
 Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandvizion.com/)** and co-founder of **[Noema Games](https://noemagames.com/)**.
 
