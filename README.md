@@ -37,6 +37,8 @@ The interesting part isn't just what the agent can do. It's how it handles thing
 ### [DevServerDeck](https://devserverdeck.com/)
 **Your development machines, wherever you are.**
 
+<img src="assets/devserverdeck-showcase.png" alt="DevServerDeck UI showcase featuring Projects, AI Studio, code editor, and Docker controls with sample data" width="100%">
+
 A remote developer operations platform for processes, logs, ports, tunnels, Git workflows, terminal commands, and AI-assisted operations.
 
 The platform is currently in **beta**. Its **native Android app is nearly finished**, with project controls, an integrated Studio (files, editor, and AI chat), and Docker container management.
@@ -45,6 +47,8 @@ The platform is currently in **beta**. Its **native Android app is nearly finish
 
 ### [Cloakspire](https://cloakspire.co/)
 **Some secrets should stay yours.**
+
+<img src="assets/cloakspire-showcase.png" alt="Cloakspire vault dashboard and companion interface showcase with sample data" width="100%">
 
 An offline-first desktop vault for developer credentials and secrets, designed around local control instead of cloud dependence.
 
