@@ -13,7 +13,7 @@ Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandviz
 I work across the full product lifecycle, from architecture and engineering to UX, testing, and delivery.
 
 - Hands-on architecture and engineering, from early concepts to working products.
-- Experience leading multidisciplinary game development teams.
+- Team leadership experience: managed a 16-person team at Noema Games and a 50-person team at Aris BC.
 - Building AI agent systems, developer platforms, and cross-platform applications.
 - Combining technical architecture with product ownership and creative thinking.
 
