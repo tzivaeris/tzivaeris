@@ -19,6 +19,8 @@ Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandviz
 ### [Eidoloom Studio](https://github.com/tzivaeris/eidoloom-studio)
 **Giving AI agents better instincts.**
 
+![Eidoloom Studio agent run — real interface screenshot](https://raw.githubusercontent.com/tzivaeris/eidoloom-studio/main/docs/screenshots/agent-run.png)
+
 An open-source, self-hosted AI agent harness and browser-based development environment. A code editor, terminals, Git, local models, MCP tools, and agent workflows work together in one place.
 
 The interesting part isn't just what the agent can do. It's how it handles things going wrong:
