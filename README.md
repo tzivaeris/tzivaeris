@@ -19,7 +19,7 @@ Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandviz
 ### [Eidoloom Studio](https://github.com/tzivaeris/eidoloom-studio)
 **Giving AI agents better instincts.**
 
-![Eidoloom Studio agent run — real interface screenshot](https://raw.githubusercontent.com/tzivaeris/eidoloom-studio/main/docs/screenshots/agent-run.png)
+![Eidoloom Studio agent run - real interface screenshot](https://raw.githubusercontent.com/tzivaeris/eidoloom-studio/main/docs/screenshots/agent-run.png)
 
 An open-source, self-hosted AI agent harness and browser-based development environment. A code editor, terminals, Git, local models, MCP tools, and agent workflows work together in one place.
 
@@ -62,14 +62,14 @@ A **nearly finished companion Android app** brings the vault to mobile, includin
 
 Game development has been a big part of my journey. I work on interactive products and experiences, including:
 
-- **Unannounced mobile game** — an arcade narrative game currently in development. More details to come.
+- **Unannounced mobile game** - an arcade narrative game currently in development. More details to come.
 
-- **Travel Agency Simulator** — a travel-business simulation project.
+- **Travel Agency Simulator** - a travel-business simulation project.
 
   [![Watch the Travel Agency Simulator video on YouTube](https://img.youtube.com/vi/ANhWwkx9q9A/hqdefault.jpg)](https://youtu.be/ANhWwkx9q9A)
 
   [Watch the Travel Agency Simulator video](https://youtu.be/ANhWwkx9q9A)
-- **[Aurora: The Lost Medallion](https://store.steampowered.com/app/1088610/)** — a narrative adventure game developed with Noema Games.
+- **[Aurora: The Lost Medallion](https://store.steampowered.com/app/1088610/)** - a narrative adventure game developed with Noema Games.
 
   [![Watch the Aurora: The Lost Medallion video on YouTube](https://img.youtube.com/vi/kkdlThnOzhI/hqdefault.jpg)](https://youtu.be/kkdlThnOzhI)
 
