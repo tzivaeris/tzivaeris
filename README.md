@@ -39,7 +39,7 @@ An open-source, self-hosted AI agent harness and browser-based development envir
 - Support for local and remote model backends.
 - Integrated tests and validation during agent workflows.
 
-**Does it help?** In a published **internal** 40-task benchmark (three runs per condition), **114/120 runs passed with guards enabled**, compared with **104/120 without**. Some results were judged by a separate AI reviewer; five judgments received a human spot-check. This is an early, limited comparison, not independent validation.
+**Does it help?** In the latest published **internal** benchmark (28 November 2026), 40 tasks were run three times per condition using one local Strata model. **116/120 runs passed with guards enabled**, compared with **99/120 without**. Results include judgments by AI reviewers, with **no human spot-check in this run**. One guarded run was counted as passing after a bug in its test checker was fixed. This is a limited internal comparison, not independent validation.
 
 [Source code](https://github.com/tzivaeris/eidoloom-studio) · [Watch the agent demo](https://github.com/tzivaeris/eidoloom-studio#watch-a-run) · [CI tests](https://github.com/tzivaeris/eidoloom-studio/actions/workflows/tests.yml) · [Benchmark and methodology](https://github.com/tzivaeris/eidoloom-studio/blob/main/docs/BENCHMARK.md)
 
