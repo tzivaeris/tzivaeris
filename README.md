@@ -70,6 +70,10 @@ Game development has been a big part of my journey. I work on interactive produc
   [Watch the Travel Agency Simulator video](https://youtu.be/ANhWwkx9q9A)
 - **[Aurora: The Lost Medallion](https://store.steampowered.com/app/1088610/)** — a narrative adventure game developed with Noema Games.
 
+  [![Watch the Aurora: The Lost Medallion video on YouTube](https://img.youtube.com/vi/kkdlThnOzhI/hqdefault.jpg)](https://youtu.be/kkdlThnOzhI)
+
+  [Watch the Aurora: The Lost Medallion video](https://youtu.be/kkdlThnOzhI)
+
 The game development side has shaped the way I think about UI, storytelling, systems, and the people using what I build.
 
 ---
