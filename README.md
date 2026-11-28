@@ -1,50 +1,77 @@
-# Hi, I'm Ioannis Chatzopoulos 👋
+# Hi, I'm Ioannis.
 
-**AI Systems Architect | Agentic AI & LLM Reliability | Software Engineer (25+ years)**
+### I build the tools I wish already existed.
 
-I'm an independent software builder based in Thessaloniki, Greece, founder of **logIC & ViZion**, and co-founder of **Noema Games**.
+**AI Systems Architect · Agentic AI & LLM Reliability · 25+ years in software engineering**
 
-I design and build AI agent systems, developer platforms, and interactive software. I focus on practical reliability, human control, and tools that solve real engineering problems.
+I build software that thinks, tools that help, and worlds worth exploring.
 
-## Featured projects
+For over 25 years, I've been turning ideas into code. Sometimes that means helping an AI agent recognize when to stop. Sometimes it's making a developer's day a little easier. And sometimes it's creating an entire game world.
 
-### 🧠 [Eidoloom Studio](https://github.com/tzivaeris/eidoloom-studio)
+I enjoy experimenting, solving difficult problems, and making complex technology feel simple.
 
-**Open-source, self-hosted AI agent harness and browser-based development environment.**
+Based in Thessaloniki, Greece. Founder of **[logIC & ViZion](https://logicandvizion.com/)** and co-founder of **Noema Games**.
 
-- Works with local model backends, including Ollama, llama.cpp, vLLM, LM Studio, and Strata.
-- Combines a code editor, terminals, Git, MCP tools, agent workflows, approvals, undo, and isolated workspaces.
-- Supports reusable agent skills, including skills created by the agent when needed.
-- Includes safeguards for repeated tool calls, stalled execution, malformed outputs, context limits, and failed tests.
+---
 
-**Reliability evidence:** In a published **internal** comparison of 40 tasks with three runs per condition, **114/120 runs passed with guards enabled**, versus **104/120 without**. Review-based cases were assessed by a separate model; five judgments were checked by a person.
+## What I'm creating
 
-[Repository](https://github.com/tzivaeris/eidoloom-studio) · [Benchmark and methodology](https://github.com/tzivaeris/eidoloom-studio/blob/main/docs/BENCHMARK.md) · [Agent demo](https://github.com/tzivaeris/eidoloom-studio#watch-a-run)
+### [Eidoloom Studio](https://github.com/tzivaeris/eidoloom-studio)
+**Giving AI agents better instincts.**
 
-### 🖥️ [DevServerDeck](https://devserverdeck.com/)
+An open-source, self-hosted AI agent harness and browser-based development environment. A code editor, terminals, Git, local models, MCP tools, and agent workflows work together in one place.
 
-**Remote developer operations control plane — SaaS in free beta.**
+The interesting part isn't just what the agent can do. It's how it handles things going wrong:
 
-Manage development machines and projects remotely: processes, logs, ports, tunnels, Git workflows, terminal commands, and AI-assisted operations. A **native Android app** is also in development.
+- Detects repeated tool calls and unproductive loops.
+- Recovers from malformed outputs and stalled tasks.
+- Uses planning, tests, checkpoints, and approvals to keep work on track.
+- Can create and reuse its own skills when needed.
 
-[Website](https://devserverdeck.com/)
+**Does it help?** In a published **internal** 40-task benchmark (three runs per condition), **114/120 runs passed with guards enabled**, compared with **104/120 without**. Some results were judged by a separate AI reviewer; five judgments received a human spot-check. This is an early, limited comparison, not independent validation.
 
-### 🔐 [Cloakspire](https://cloakspire.co/)
+[Explore the code](https://github.com/tzivaeris/eidoloom-studio) · [See the benchmark](https://github.com/tzivaeris/eidoloom-studio/blob/main/docs/BENCHMARK.md)
 
-**Offline-first vault for developer secrets and passwords.**
+### [DevServerDeck](https://devserverdeck.com/)
+**Your development machines, wherever you are.**
 
-A local encrypted vault designed to keep credentials under the developer's control, without requiring a cloud account.
+A remote developer operations platform for processes, logs, ports, tunnels, Git workflows, terminal commands, and AI-assisted operations.
 
-[Website](https://cloakspire.co/)
+Currently in **beta**. I'm also building a **native Android app** to make remote development easier on the go.
 
-## Beyond AI
+[Explore DevServerDeck](https://devserverdeck.com/)
 
-I also work on games and interactive products, including **Brickmello**, **Travel Agency Simulator**, and **Aurora: The Lost Medallion**. My background covers software architecture, C#/Unity development, product design, and technical leadership.
+### [Cloakspire](https://cloakspire.co/)
+**Some secrets should stay yours.**
 
-## Areas of focus
+An offline-first vault for developer credentials and secrets, designed around local control instead of cloud dependence.
 
-`Agentic AI` · `LLM Evaluation & Reliability` · `MCP & Tool Orchestration` · `Python` · `C#` · `TypeScript` · `React / Next.js` · `Developer Infrastructure` · `Product Engineering`
+[Explore Cloakspire](https://cloakspire.co/)
 
-## Connect
+---
 
-[Portfolio](https://logicandvizion.com/) · [LinkedIn](https://www.linkedin.com/in/giannishatzopoulos/) · [X / Twitter](https://x.com/tzivaeris)
+## Sometimes I build worlds, too
+
+Game development has been a big part of my journey. I work on interactive products and experiences, including:
+
+- **Brickmello** — an interactive game project **in development, not yet released**.
+- **Travel Agency Simulator** — a travel-business simulation project.
+- **[Aurora: The Lost Medallion](https://store.steampowered.com/app/1088610/)** — a narrative adventure game developed with Noema Games.
+
+The game development side has shaped the way I think about UI, storytelling, systems, and the people using what I build.
+
+---
+
+## Things I like working on
+
+**AI systems:** Agent orchestration, local LLMs, MCP, evaluation, and reliability.
+
+**Developer tools:** Python, C#, TypeScript, React, Next.js, remote operations, and automation.
+
+**Creative technology:** Unity, interactive software, games, UI/UX, sound, and music.
+
+---
+
+### Curious by nature. Builder by choice.
+
+[Portfolio](https://logicandvizion.com/) · [LinkedIn](https://www.linkedin.com/in/giannishatzopoulos/) · [X](https://x.com/tzivaeris)
