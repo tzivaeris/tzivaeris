@@ -93,13 +93,15 @@ A narrative adventure game developed with Noema Games.
 
 ---
 
-## Things I like working on
+## Technical expertise
 
-**AI systems:** Agent orchestration, local LLMs, MCP, evaluation, and reliability.
+**AI & Agent Engineering:** Agent orchestration, local LLM deployment, MCP integration, tool execution, evaluation, and reliability safeguards.
 
-**Developer tools:** Python, C#, TypeScript, React, Next.js, remote operations, and automation.
+**Software Architecture & Development:** Python, C#, TypeScript, React, Next.js, backend systems, APIs, and developer infrastructure.
 
-**Creative technology:** Unity, interactive software, games, UI/UX, sound, and music.
+**Cross-Platform & Game Development:** Native Android, desktop applications, Unity, interactive systems, UX, and game production.
+
+**Product & Technical Leadership:** System design, technical planning, product ownership, multidisciplinary team leadership, and delivery.
 
 ---
 
