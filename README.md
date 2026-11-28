@@ -37,7 +37,7 @@ The interesting part isn't just what the agent can do. It's how it handles thing
 
 A remote developer operations platform for processes, logs, ports, tunnels, Git workflows, terminal commands, and AI-assisted operations.
 
-Currently in **beta**, with a working **native Android app** under active development. The mobile app already includes project controls, an integrated Studio (files, editor, and AI chat), and Docker container management.
+The platform is currently in **beta**. Its **native Android app is nearly finished**, with project controls, an integrated Studio (files, editor, and AI chat), and Docker container management.
 
 [Explore DevServerDeck](https://devserverdeck.com/)
 
@@ -46,7 +46,7 @@ Currently in **beta**, with a working **native Android app** under active develo
 
 An offline-first desktop vault for developer credentials and secrets, designed around local control instead of cloud dependence.
 
-I'm also developing a **companion Android app**. The mobile prototype includes a vault dashboard, projects, credentials, SSH server entries, favorites, and quick links.
+A **nearly finished companion Android app** brings the vault to mobile, including a dashboard, projects, credentials, SSH server entries, favorites, and quick links.
 
 [Explore Cloakspire](https://cloakspire.co/)
 
