@@ -2,7 +2,7 @@
 
 ### I build the tools I wish already existed.
 
-**AI Systems Architect · Agentic AI Engineer · Game Developer · 25+ years in software engineering**
+**25+ years of turning ideas into software, AI systems, and interactive worlds.**
 
 I build software that thinks, tools that help, and worlds worth exploring.
 
