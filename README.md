@@ -46,7 +46,7 @@ An open-source, self-hosted AI agent harness and browser-based development envir
 ### [DevServerDeck](https://devserverdeck.com/)
 **Your development machines, wherever you are.**
 
-<img src="assets/devserverdeck-showcase.png" alt="DevServerDeck UI showcase featuring Projects, AI Studio, code editor, and Docker controls with sample data" width="100%">
+<img src="assets/devserverdeck-showcase-1.png" alt="DevServerDeck UI showcase featuring Projects, AI Studio, code editor, and Docker controls with sample data" width="100%">
 
 A remote developer operations platform for processes, logs, ports, tunnels, Git workflows, terminal commands, and AI-assisted operations.
 
